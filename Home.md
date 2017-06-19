@@ -1,1 +1,1 @@
-Welcome to the aragon-cfh wiki!
+Welcome to the gimli-rc wiki!
